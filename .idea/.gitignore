@@ -1,0 +1,10 @@
+# Default ignored files
+/../../EmployeePayrollSystem./.idea/shelf/
+/../../EmployeePayrollSystem./.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../EmployeePayrollSystem./.idea/httpRequests/
+# Ignored default folder with query files
+/../../EmployeePayrollSystem./.idea/queries/
+# Datasource local storage ignored files
+/../../EmployeePayrollSystem./.idea/dataSources/
+/../../EmployeePayrollSystem./.idea/dataSources.local.xml
